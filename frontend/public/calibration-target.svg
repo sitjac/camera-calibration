@@ -1,0 +1,46 @@
+<svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="220" rx="8" fill="#F8FAFC"/>
+  <rect x="28" y="24" width="264" height="172" rx="6" fill="#111827"/>
+  <g transform="translate(48 42)">
+    <rect width="224" height="136" fill="#FFFFFF"/>
+    <g fill="#111827">
+      <rect x="0" y="0" width="28" height="17"/>
+      <rect x="56" y="0" width="28" height="17"/>
+      <rect x="112" y="0" width="28" height="17"/>
+      <rect x="168" y="0" width="28" height="17"/>
+      <rect x="28" y="17" width="28" height="17"/>
+      <rect x="84" y="17" width="28" height="17"/>
+      <rect x="140" y="17" width="28" height="17"/>
+      <rect x="196" y="17" width="28" height="17"/>
+      <rect x="0" y="34" width="28" height="17"/>
+      <rect x="56" y="34" width="28" height="17"/>
+      <rect x="112" y="34" width="28" height="17"/>
+      <rect x="168" y="34" width="28" height="17"/>
+      <rect x="28" y="51" width="28" height="17"/>
+      <rect x="84" y="51" width="28" height="17"/>
+      <rect x="140" y="51" width="28" height="17"/>
+      <rect x="196" y="51" width="28" height="17"/>
+      <rect x="0" y="68" width="28" height="17"/>
+      <rect x="56" y="68" width="28" height="17"/>
+      <rect x="112" y="68" width="28" height="17"/>
+      <rect x="168" y="68" width="28" height="17"/>
+      <rect x="28" y="85" width="28" height="17"/>
+      <rect x="84" y="85" width="28" height="17"/>
+      <rect x="140" y="85" width="28" height="17"/>
+      <rect x="196" y="85" width="28" height="17"/>
+      <rect x="0" y="102" width="28" height="17"/>
+      <rect x="56" y="102" width="28" height="17"/>
+      <rect x="112" y="102" width="28" height="17"/>
+      <rect x="168" y="102" width="28" height="17"/>
+      <rect x="28" y="119" width="28" height="17"/>
+      <rect x="84" y="119" width="28" height="17"/>
+      <rect x="140" y="119" width="28" height="17"/>
+      <rect x="196" y="119" width="28" height="17"/>
+    </g>
+  </g>
+  <circle cx="76" cy="59" r="4" fill="#10B981"/>
+  <circle cx="244" cy="59" r="4" fill="#10B981"/>
+  <circle cx="76" cy="161" r="4" fill="#10B981"/>
+  <circle cx="244" cy="161" r="4" fill="#10B981"/>
+  <path d="M76 59H244M76 161H244M76 59V161M244 59V161" stroke="#10B981" stroke-width="2" stroke-dasharray="5 5"/>
+</svg>
