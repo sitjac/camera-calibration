@@ -1,0 +1,17 @@
+services:
+  camera-calibration:
+    build: .
+    image: industrial-camera-calibration:latest
+    container_name: camera-calibration
+    ports:
+      - "8000:8000"
+    environment:
+      CALIBRATION_WORKDIR: /app/data/jobs
+      CALIBRATION_FRONTEND_DIR: /app/frontend/dist
+      CALIBRATION_CPP_BINARY: /app/backend/cpp/build/calibration_cpp
+    volumes:
+      - calibration_jobs:/app/data/jobs
+    restart: unless-stopped
+
+volumes:
+  calibration_jobs:
